@@ -1,0 +1,4 @@
+Modelo de frutos instalado desde FrutosF.zip: 7 clases.
+Este modelo utiliza solamente el labels.txt de esta carpeta, respetando el orden exportado.
+Para reemplazarlo, copia ambos archivos y vuelve a ejecutar Flutter Pub Get y la aplicación.
+Entrada RGB float32 [1,224,224,3], normalización -1 a 1.
